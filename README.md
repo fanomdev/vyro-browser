@@ -1,4 +1,36 @@
-# VYRO Browser
+<p align="center">
+  <img src="docs/banner.svg" alt="VYRO Browser banner" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Browser-00B4D8?style=for-the-badge" alt="Category">
+  <img src="https://img.shields.io/badge/Stack-Rust%20%C2%B7%20Tauri-7C5CFF?style=for-the-badge" alt="Stack">
+  <img src="https://img.shields.io/badge/Author-fanom-A855F7?style=for-the-badge" alt="Author">
+</p>
+
+<h1 align="center">VYRO Browser</h1>
+<p align="center"><strong>A Rust core and Tauri shell around real system webviews — browse beyond limits.</strong></p>
+
+<p align="center">
+  <a href="#use-cases"><b>Use cases</b></a> ·
+  <a href="https://github.com/fanomdev/vyro-browser"><b>Repository</b></a> ·
+  <a href="https://github.com/fanomdev"><b>More by FANOM</b></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="docs/logo.svg" alt="VYRO Browser logo" width="72">
+</p>
+
+<h2 align="center" id="use-cases">Use cases</h2>
+
+- **Browse with tabs** — Each tab is a genuine system webview with back, forward, reload and address-bar search.
+- **Block trackers** — EasyList-style filters, per-site allowlisting, live counters and top blocked domains.
+- **Stay organized** — Bookmarks with folders and import/export, searchable history and resumable downloads.
+- **Lock things down** — Encrypted password vault, Safe Browsing, fingerprint mitigations and a VPN layer with kill switch.
+
+---
 
 **Browse Beyond Limits.**
 
